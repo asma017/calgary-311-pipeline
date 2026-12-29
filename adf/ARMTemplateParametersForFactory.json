@@ -1,0 +1,24 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "factoryName": {
+            "value": "adf-capstone311-aa"
+        },
+        "ls_sql_db311_password": {
+            "value": ""
+        },
+        "ls_sql_db311_properties_typeProperties_server": {
+            "value": "<your-server>.database.windows.net"
+        },
+        "ls_sql_db311_properties_typeProperties_database": {
+            "value": "db311"
+        },
+        "ls_sql_db311_properties_typeProperties_userName": {
+            "value": "<your-sql-login>"
+        },
+        "ls_adls_capstone311_properties_typeProperties_url": {
+            "value": "https://<your-storage>.dfs.core.windows.net/"
+        }
+    }
+}
